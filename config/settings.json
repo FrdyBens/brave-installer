@@ -1,0 +1,8 @@
+{
+  "requireEncryption": true,
+  "enforceDomainAllowlist": true,
+  "defaultDomainAction": "deny",
+  "blockHttp": false,
+  "allowLocalhost": false,
+  "logBlockedRequests": true
+}

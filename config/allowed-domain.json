@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "defaultAction": "deny",
+  "domains": [
+    { "domain": "github.com", "includeSubdomains": true },
+    { "domain": "wikipedia.org", "includeSubdomains": true },
+
+    { "domain": "aestylla.com", "includeSubdomains": true },
+    { "domain": "aestylla.co", "includeSubdomains": true },
+    { "domain": "aestylla.my", "includeSubdomains": true },
+    { "domain": "aestylla.store", "includeSubdomains": true },
+
+    { "domain": "aestylle.com", "includeSubdomains": true },
+    { "domain": "aestylle.co", "includeSubdomains": true },
+    { "domain": "aestylle.my", "includeSubdomains": true },
+    { "domain": "aestylle.store", "includeSubdomains": true },
+
+    { "domain": "6e4.fun", "includeSubdomains": true }
+  ]
+}
